@@ -1,0 +1,163 @@
+{
+ "schema_version": 1,
+ "source_repository": "data-quality-incident-lab",
+ "refresh_command": "python -m dqlab export-playground",
+ "fixture": {
+  "path": "data/playground/monitoring.json",
+  "sha256": "0e0ef3927af9692e2f6eae524d0232042a7eb51d9d559e68d10f207821f950c6"
+ },
+ "inputs_sha256": {
+  "data/sample/manifests/daily_sales_2026-03-07.json": "1c523c17e08b62328e8d3dd8d13aeab26b3c967c35a8a8528c275f1d160121f6",
+  "data/sample/manifests/daily_sales_2026-10-31.json": "ade1971418f1e3c9b7e8350f8598641a25c02db2b41f656f32c27e76f6f081fb",
+  "data/sample/manifests/daily_sales_2026-11-16.json": "1cf61013b426ca53849a751b1e063978a4066dd76b0c272010eac51520f6c1b6",
+  "data/sample/manifests/daily_sales_2026-11-26.json": "fa8aa3c8b74a69f53be21c9555036cf9ffc69614e50897a7870e6587550b67fa",
+  "data/sample/sales/2026-03-07.csv": "6630e5f29bc3f5f0fad51b989f914a3889e96c3d3ccb90f23d1a113b7c55829c",
+  "data/sample/sales/2026-10-31.csv": "c900ee2a8430e86595463faf0301c434a3674d4e84c3189b24f1bb1191159685",
+  "data/sample/sales/2026-11-16.csv": "2e486eec336e49f9c5331543153c08d31f37e172d0f93ac7986d225ef5107936",
+  "data/sample/scenarios/dst_fall_back.json": "3246f03c390b8bbd2b326583302563ac8bdf965ce8c0c6c7fc3b47e7eba0404f",
+  "data/sample/scenarios/dst_spring_forward.json": "74bfe91be5db797772373dae32754e1abe40c51f76ecb223d760888aadf90078",
+  "data/sample/scenarios/late_event_timezone.json": "219ebc0de928786274897fd2b7c696ee555f80426e66cc6fe0bd6d8aaca94bbe",
+  "data/sample/scenarios/low_row_count.json": "f1478a0ed30ac45374e0f8461d867b675a86e7b5d57291a792f959890180bb95",
+  "data/sample/scenarios/manifest_unavailable.json": "ec224fdd911ea1fe00b27365fec14091ff5805639819f8040d0f17287d8aead6",
+  "data/sample/scenarios/missing_region_east.json": "88e550038d068ae04b4f9bfa4b053ed4f6f939725bdcf63018443cfd7b543faa",
+  "data/sample/scenarios/missing_region_north.json": "8db4b2e9df1aa60a4de7576ec65d07f6477d803f6e6f076863398f93f86bc69e",
+  "data/sample/scenarios/missing_region_south.json": "6259462b3d7955c7de7488376776ac64047ae2edce87bb2d797f92975242573c",
+  "data/sample/scenarios/missing_region_west.json": "2bc980c73276c23c3f0c1ebf39c907949949d814ab70ade6ae4fcf6f98b75057",
+  "data/sample/scenarios/on_time_clean.json": "08290c57384d4c64504c84b89e57c229e44b79246d9c53dcd504552573e6e098",
+  "data/sample/scenarios/out_of_order_batch.json": "6afec68c705efce2ee74a4eb1d5ef19712ae8562c0292f68a052a6f70e1ee74a",
+  "data/sample/scenarios/pause_retry.json": "ae0dbfe150c52994c50db0bfe84ca117d09851be25a23b4281e9e82e66ed3a9b",
+  "data/sample/scenarios/zero_activity_day.json": "b5a056b01e02dab81dfdc681980f83fa4f5a5e9bf7cc9e64c3573ad1c4f74311",
+  "dqlab/__init__.py": "dbd013589092ee00640ef3618a223b655b209fa0b06b310c1a58cea1f400f7c1",
+  "dqlab/__main__.py": "062d2195a5c778f4e589518fd1fb0c8a129ac329c707dc26cbd3abd9c829265f",
+  "dqlab/checks.py": "2fc34cc4584685ef5bf7fbb607a9ce01ba2413fc07902231896af839a178fa1b",
+  "dqlab/clock.py": "72712a6463cc17c423de233955e86030a4324148519d9efcc2aef0b6eb4f1ef4",
+  "dqlab/config.py": "fc09097a4ef4a23fc2b3eb9463166f0850424a9fa90ff7bcf2d321c7fd49cb2e",
+  "dqlab/engine.py": "de5f9034cb95ff22c4c0b6975f77b0ab6da65f56983f70552d0d3aebaf56a326",
+  "dqlab/playground.py": "b90fc8ef3cad9d7cce6c45edaa227fbd23e571683394c981c37639d394e6d96d",
+  "dqlab/runner.py": "780866269862e0b1b6cfed23b2619b55ed5bf50bce44749d1d80a4f7f63f5b40",
+  "dqlab/sample_data.py": "53801f0443eb67b0a535040eb1fc7ac72eb8a824220a9a91b19cab0b35535af4",
+  "dqlab/scenarios.py": "6fe3e2e5ac4cef4b96deb0590334c66a54d644ac2d1897dbf4ab73c5d2f20804",
+  "dqlab/store.py": "52936ffe6017b240f5f8698be70d4ef55698623875bc82f251d29f8854786aba",
+  "dqlab/summary.py": "2bb067a65388b5a71327d0c9184c552c57967fadf176132462eea3a517fc06f5",
+  "dqlab/timeutil.py": "72c95d7e5e6001a0336119aa3f28e6f668152fc10587584b6dfea6afdf4da890",
+  "sql/checks/non_null.sql": "42339189c5f17c46dddbe1f6872bc4d3120885e2e5fb614c20bb66ace00972ca",
+  "sql/checks/partition_presence.sql": "08a342e2a7924bf38538c9c5d7317af343284b219d2e681eb0d0c5823655cce3",
+  "sql/checks/reconciliation.sql": "b419d038ab4a00274ac0bb0337b8b08d4af8354fe28660976186693b1f45c3c7",
+  "sql/checks/source_counts.sql": "e705db848410ab01d599d41c33e7060d506b7135f17e6c924680160950d67b3b",
+  "sql/checks/uniqueness.sql": "9b50ffcadb42508e5bbd201758e6e05cfc0ad51fabff54dcaac8832ceb1ab280",
+  "sql/schema.sql": "8a2d5146660b9c9965037dca6932780121f1b24a99728d5268995cac62b98fef"
+ },
+ "expected_results": {
+  "dst_fall_back": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261031-01"
+   ],
+   "steps": 8
+  },
+  "dst_spring_forward": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20260307-01"
+   ],
+   "steps": 8
+  },
+  "late_event_timezone": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261116-01"
+   ],
+   "steps": 7
+  },
+  "low_row_count": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261116-01"
+   ],
+   "steps": 8
+  },
+  "manifest_unavailable": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261116-01"
+   ],
+   "steps": 7
+  },
+  "missing_region_east": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261116-01"
+   ],
+   "steps": 9
+  },
+  "missing_region_north": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261116-01"
+   ],
+   "steps": 9
+  },
+  "missing_region_south": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261116-01"
+   ],
+   "steps": 9
+  },
+  "missing_region_west": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261116-01"
+   ],
+   "steps": 9
+  },
+  "on_time_clean": {
+   "final_status": "healthy",
+   "incidents_opened": 0,
+   "alerts_sent": 0,
+   "incident_ids": [],
+   "steps": 7
+  },
+  "out_of_order_batch": {
+   "final_status": "healthy",
+   "incidents_opened": 0,
+   "alerts_sent": 0,
+   "incident_ids": [],
+   "steps": 5
+  },
+  "pause_retry": {
+   "final_status": "healthy",
+   "incidents_opened": 1,
+   "alerts_sent": 2,
+   "incident_ids": [
+    "DQ-daily_sales-20261116-01"
+   ],
+   "steps": 9
+  },
+  "zero_activity_day": {
+   "final_status": "healthy",
+   "incidents_opened": 0,
+   "alerts_sent": 0,
+   "incident_ids": [],
+   "steps": 6
+  }
+ }
+}

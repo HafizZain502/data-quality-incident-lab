@@ -1,0 +1,5 @@
+# The monitor itself needs only the Python standard library.
+# Versions below are the ones the suite was run with locally.
+pytest==9.0.3
+# Only for scripts/make_chart.py:
+matplotlib==3.11.0

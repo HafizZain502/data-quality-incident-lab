@@ -1,0 +1,145 @@
+{
+  "id": "pause_retry",
+  "title": "Upstream job paused after two regions, then retried",
+  "question": "Nothing failed loudly. When should someone be told?",
+  "business_date": "2026-11-16",
+  "events": [
+    {
+      "event_id": "20261116-001",
+      "type": "manifest_published",
+      "emitted_at": "2026-11-17T10:39:00Z",
+      "received_at": "2026-11-17T10:40:00Z",
+      "business_date": "2026-11-16",
+      "manifest_ref": "manifests/daily_sales_2026-11-16.json"
+    },
+    {
+      "event_id": "20261116-002",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T10:47:00Z",
+      "received_at": "2026-11-17T10:48:00Z",
+      "business_date": "2026-11-16",
+      "region": "north",
+      "load_id": "2026-11-16:north:a",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "north"
+      }
+    },
+    {
+      "event_id": "20261116-003",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T10:51:00Z",
+      "received_at": "2026-11-17T10:52:00Z",
+      "business_date": "2026-11-16",
+      "region": "south",
+      "load_id": "2026-11-16:south:a",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "south"
+      }
+    },
+    {
+      "event_id": "20261116-004",
+      "type": "tick",
+      "emitted_at": "2026-11-17T11:14:00Z",
+      "received_at": "2026-11-17T11:14:00Z",
+      "business_date": "2026-11-16"
+    },
+    {
+      "event_id": "20261116-005",
+      "type": "tick",
+      "emitted_at": "2026-11-17T11:16:00Z",
+      "received_at": "2026-11-17T11:16:00Z",
+      "business_date": "2026-11-16"
+    },
+    {
+      "event_id": "20261116-006",
+      "type": "tick",
+      "emitted_at": "2026-11-17T11:20:00Z",
+      "received_at": "2026-11-17T11:20:00Z",
+      "business_date": "2026-11-16"
+    },
+    {
+      "event_id": "20261116-007",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T11:27:00Z",
+      "received_at": "2026-11-17T11:28:00Z",
+      "business_date": "2026-11-16",
+      "region": "east",
+      "load_id": "2026-11-16:east:a",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "east"
+      }
+    },
+    {
+      "event_id": "20261116-008",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T11:28:00Z",
+      "received_at": "2026-11-17T11:29:00Z",
+      "business_date": "2026-11-16",
+      "region": "west",
+      "load_id": "2026-11-16:west:a",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "west"
+      }
+    },
+    {
+      "event_id": "20261116-009",
+      "type": "success_marker",
+      "emitted_at": "2026-11-17T11:30:00Z",
+      "received_at": "2026-11-17T11:30:00Z",
+      "business_date": "2026-11-16",
+      "run_id": "r2"
+    }
+  ],
+  "checkpoints": [
+    {
+      "at_local": "06:14",
+      "status": "pending",
+      "open_incident_id": null,
+      "incidents_opened": 0,
+      "alerts_sent": 0,
+      "causes": []
+    },
+    {
+      "at_local": "06:16",
+      "status": "incident_open",
+      "open_incident_id": "DQ-daily_sales-20261116-01",
+      "incidents_opened": 1,
+      "alerts_sent": 1,
+      "causes": [
+        "freshness_missed"
+      ]
+    },
+    {
+      "at_local": "06:20",
+      "status": "incident_open",
+      "open_incident_id": "DQ-daily_sales-20261116-01",
+      "incidents_opened": 1,
+      "alerts_sent": 1,
+      "causes": [
+        "freshness_missed"
+      ]
+    },
+    {
+      "at_local": "06:29",
+      "status": "incident_open",
+      "open_incident_id": "DQ-daily_sales-20261116-01",
+      "incidents_opened": 1,
+      "alerts_sent": 1,
+      "causes": [
+        "freshness_missed"
+      ]
+    },
+    {
+      "at_local": "06:30",
+      "status": "healthy",
+      "open_incident_id": null,
+      "incidents_opened": 1,
+      "alerts_sent": 2,
+      "causes": []
+    }
+  ]
+}

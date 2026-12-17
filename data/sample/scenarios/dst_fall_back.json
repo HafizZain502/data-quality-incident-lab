@@ -1,0 +1,118 @@
+{
+  "id": "dst_fall_back",
+  "title": "Deadline on the fall-back morning (1 Nov 2026, EST resumes)",
+  "question": "Is the 06:15 local deadline computed in the right UTC offset?",
+  "business_date": "2026-10-31",
+  "events": [
+    {
+      "event_id": "20261031-001",
+      "type": "manifest_published",
+      "emitted_at": "2026-11-01T10:39:00Z",
+      "received_at": "2026-11-01T10:40:00Z",
+      "business_date": "2026-10-31",
+      "manifest_ref": "manifests/daily_sales_2026-10-31.json"
+    },
+    {
+      "event_id": "20261031-002",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-01T10:47:00Z",
+      "received_at": "2026-11-01T10:48:00Z",
+      "business_date": "2026-10-31",
+      "region": "north",
+      "load_id": "2026-10-31:north:a",
+      "rows_ref": {
+        "file": "sales/2026-10-31.csv",
+        "region": "north"
+      }
+    },
+    {
+      "event_id": "20261031-003",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-01T10:51:00Z",
+      "received_at": "2026-11-01T10:52:00Z",
+      "business_date": "2026-10-31",
+      "region": "south",
+      "load_id": "2026-10-31:south:a",
+      "rows_ref": {
+        "file": "sales/2026-10-31.csv",
+        "region": "south"
+      }
+    },
+    {
+      "event_id": "20261031-004",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-01T10:57:00Z",
+      "received_at": "2026-11-01T10:58:00Z",
+      "business_date": "2026-10-31",
+      "region": "east",
+      "load_id": "2026-10-31:east:a",
+      "rows_ref": {
+        "file": "sales/2026-10-31.csv",
+        "region": "east"
+      }
+    },
+    {
+      "event_id": "20261031-005",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-01T11:04:00Z",
+      "received_at": "2026-11-01T11:05:00Z",
+      "business_date": "2026-10-31",
+      "region": "west",
+      "load_id": "2026-10-31:west:a",
+      "rows_ref": {
+        "file": "sales/2026-10-31.csv",
+        "region": "west"
+      }
+    },
+    {
+      "event_id": "20261031-006",
+      "type": "tick",
+      "emitted_at": "2026-11-01T11:14:00Z",
+      "received_at": "2026-11-01T11:14:00Z",
+      "business_date": "2026-10-31"
+    },
+    {
+      "event_id": "20261031-007",
+      "type": "tick",
+      "emitted_at": "2026-11-01T11:16:00Z",
+      "received_at": "2026-11-01T11:16:00Z",
+      "business_date": "2026-10-31"
+    },
+    {
+      "event_id": "20261031-008",
+      "type": "success_marker",
+      "emitted_at": "2026-11-01T11:20:00Z",
+      "received_at": "2026-11-01T11:20:00Z",
+      "business_date": "2026-10-31",
+      "run_id": "r1"
+    }
+  ],
+  "checkpoints": [
+    {
+      "at_local": "06:14",
+      "status": "pending",
+      "open_incident_id": null,
+      "incidents_opened": 0,
+      "alerts_sent": 0,
+      "causes": []
+    },
+    {
+      "at_local": "06:16",
+      "status": "incident_open",
+      "open_incident_id": "DQ-daily_sales-20261031-01",
+      "incidents_opened": 1,
+      "alerts_sent": 1,
+      "causes": [
+        "freshness_missed"
+      ]
+    },
+    {
+      "at_local": "06:20",
+      "status": "healthy",
+      "open_incident_id": null,
+      "incidents_opened": 1,
+      "alerts_sent": 2,
+      "causes": []
+    }
+  ]
+}

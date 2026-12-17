@@ -1,0 +1,169 @@
+{
+  "id": "missing_region_south",
+  "title": "South region missing at the success marker",
+  "question": "The job reported success at 06:15, but did south load?",
+  "business_date": "2026-11-16",
+  "events": [
+    {
+      "event_id": "20261116-001",
+      "type": "manifest_published",
+      "emitted_at": "2026-11-17T10:39:00Z",
+      "received_at": "2026-11-17T10:40:00Z",
+      "business_date": "2026-11-16",
+      "manifest_ref": "manifests/daily_sales_2026-11-16.json"
+    },
+    {
+      "event_id": "20261116-002",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T10:47:00Z",
+      "received_at": "2026-11-17T10:48:00Z",
+      "business_date": "2026-11-16",
+      "region": "north",
+      "load_id": "2026-11-16:north:a",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "north"
+      }
+    },
+    {
+      "event_id": "20261116-003",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T10:57:00Z",
+      "received_at": "2026-11-17T10:58:00Z",
+      "business_date": "2026-11-16",
+      "region": "east",
+      "load_id": "2026-11-16:east:a",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "east"
+      }
+    },
+    {
+      "event_id": "20261116-004",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T10:58:00Z",
+      "received_at": "2026-11-17T10:59:00Z",
+      "business_date": "2026-11-16",
+      "region": "west",
+      "load_id": "2026-11-16:west:a",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "west"
+      }
+    },
+    {
+      "event_id": "20261116-005",
+      "type": "tick",
+      "emitted_at": "2026-11-17T11:14:00Z",
+      "received_at": "2026-11-17T11:14:00Z",
+      "business_date": "2026-11-16"
+    },
+    {
+      "event_id": "20261116-006",
+      "type": "success_marker",
+      "emitted_at": "2026-11-17T11:15:00Z",
+      "received_at": "2026-11-17T11:15:00Z",
+      "business_date": "2026-11-16",
+      "run_id": "r1"
+    },
+    {
+      "event_id": "20261116-007",
+      "type": "success_marker",
+      "emitted_at": "2026-11-17T11:20:00Z",
+      "received_at": "2026-11-17T11:20:00Z",
+      "business_date": "2026-11-16",
+      "run_id": "r1"
+    },
+    {
+      "event_id": "20261116-008",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T11:21:00Z",
+      "received_at": "2026-11-17T11:22:00Z",
+      "business_date": "2026-11-16",
+      "region": "south",
+      "load_id": "2026-11-16:south:b",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "south",
+        "limit": 66
+      }
+    },
+    {
+      "event_id": "20261116-009",
+      "type": "partition_loaded",
+      "emitted_at": "2026-11-17T11:24:30Z",
+      "received_at": "2026-11-17T11:25:00Z",
+      "business_date": "2026-11-16",
+      "region": "south",
+      "load_id": "2026-11-16:south:c",
+      "rows_ref": {
+        "file": "sales/2026-11-16.csv",
+        "region": "south"
+      }
+    },
+    {
+      "event_id": "20261116-010",
+      "type": "success_marker",
+      "emitted_at": "2026-11-17T11:24:50Z",
+      "received_at": "2026-11-17T11:25:00Z",
+      "business_date": "2026-11-16",
+      "run_id": "r2"
+    }
+  ],
+  "checkpoints": [
+    {
+      "at_local": "05:40",
+      "status": "pending",
+      "open_incident_id": null,
+      "incidents_opened": 0,
+      "alerts_sent": 0
+    },
+    {
+      "at_local": "06:14",
+      "status": "pending",
+      "open_incident_id": null,
+      "incidents_opened": 0,
+      "alerts_sent": 0,
+      "causes": []
+    },
+    {
+      "at_local": "06:15",
+      "status": "incident_open",
+      "open_incident_id": "DQ-daily_sales-20261116-01",
+      "incidents_opened": 1,
+      "alerts_sent": 1,
+      "causes": [
+        "partition_missing:south"
+      ]
+    },
+    {
+      "at_local": "06:20",
+      "status": "incident_open",
+      "open_incident_id": "DQ-daily_sales-20261116-01",
+      "incidents_opened": 1,
+      "alerts_sent": 1,
+      "causes": [
+        "partition_missing:south"
+      ]
+    },
+    {
+      "at_local": "06:22",
+      "status": "incident_open",
+      "open_incident_id": "DQ-daily_sales-20261116-01",
+      "incidents_opened": 1,
+      "alerts_sent": 1,
+      "causes": [
+        "row_count_mismatch:south",
+        "reconciliation_out_of_tolerance:south"
+      ]
+    },
+    {
+      "at_local": "06:25",
+      "status": "healthy",
+      "open_incident_id": null,
+      "incidents_opened": 1,
+      "alerts_sent": 2,
+      "causes": []
+    }
+  ]
+}

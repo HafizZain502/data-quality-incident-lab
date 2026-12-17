@@ -1,0 +1,22 @@
+{
+  "dataset": "daily_sales",
+  "business_date": "2026-11-26",
+  "regions": {
+    "east": {
+      "expected_rows": 0,
+      "control_total_cents": 0
+    },
+    "north": {
+      "expected_rows": 0,
+      "control_total_cents": 0
+    },
+    "south": {
+      "expected_rows": 0,
+      "control_total_cents": 0
+    },
+    "west": {
+      "expected_rows": 0,
+      "control_total_cents": 0
+    }
+  }
+}
