@@ -4,6 +4,8 @@
 
 The decision it supports is the one an analyst makes at 06:15: can the morning dashboard be trusted, and if not, what exactly is missing?
 
+**Try it in your browser:** [step through the morning and verify recovery](https://hafizzain502.github.io/analytics-playground/monitoring/) (synthetic data, no install).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/incident-timeline-dark.svg">
   <img alt="Step chart of regions loaded between 05:35 and 06:40 local time. Three of four regions are present from 05:58. The incident is open from 06:15 to 06:25. At 06:22 all four regions are present but west is short, so the incident stays open until the full reload at 06:25. There are two alerts, at 06:15 and 06:25, and none at the 06:20 repeat." src="assets/incident-timeline-light.svg" width="720">
